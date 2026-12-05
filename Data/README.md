@@ -1,5 +1,7 @@
 # Data Acquisition and Preparation Instructions
 
+**Important:** The raw EPA data files are not included in this repository. You must download the five PM2.5 CSV files (2021–2025) from the EPA AirData website using the instructions below before beginning the data pre-processing steps.
+
 ## 1. Data Source
 
 This project uses publicly available air quality measurements from the U.S. Environmental Protection Agency (EPA) Air Quality System (AQS).
