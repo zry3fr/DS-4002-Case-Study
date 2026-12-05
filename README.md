@@ -14,7 +14,7 @@ Can EPA pollution measurements predict next-day average PM2.5 concentration at t
 
 The goal is to develop and evaluate a time-series forecasting model that predicts the next day's average PM2.5 concentration using historical measurements from the site.
 
-Students will compare their model against a baseline prediction in which tomorrow's PM2.5 concentration is assumed to be the same as today's. The target is to achieve a test-set Mean Absolute Error (MAE) at least 10% lower than the baseline.
+You will compare your model against a baseline prediction in which tomorrow's PM2.5 concentration is assumed to be the same as today's. The target is to achieve a test-set Mean Absolute Error (MAE) at least 10% lower than the baseline.
 
 ## Getting Started
 
