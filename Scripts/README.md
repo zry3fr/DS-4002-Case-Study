@@ -69,7 +69,7 @@ The final evaluation reports:
 
 The original project was tested using Python 3.14.7 and specific versions of its Python libraries.
 
-Refer to the original project's requirement.txt file for the tested package versions and installation instructions.
+Refer to the original project's `requirements.txt` file for the tested package versions and installation instructions.
 
 **Original Project 2 Repository:**
 [https://github.com/nguyena221/DS4002-project2](https://github.com/nguyena221/DS4002-project2)
